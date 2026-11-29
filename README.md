@@ -2,6 +2,14 @@
 
 [![tests](https://github.com/jaeyeopme/hermes-plugin-antigravity-subscription/actions/workflows/test.yml/badge.svg)](https://github.com/jaeyeopme/hermes-plugin-antigravity-subscription/actions/workflows/test.yml)
 
+> [!WARNING]
+> **Discontinued.** Google suspends Antigravity accounts that are used from third-party tools
+> (`403 TOS_VIOLATION`), and accounts used with this plugin were suspended. Plugins that run Google's
+> `agy` CLI instead have had accounts suspended too. This repository is archived and gets no more
+> releases. Uninstall it with `hermes plugins remove antigravity-subscription` and
+> delete `.antigravity_oauth.json` from your Hermes home. To use Gemini in Hermes, use an AI Studio
+> API key (`GEMINI_API_KEY`) or Vertex AI.
+
 A [Hermes](https://github.com/NousResearch/hermes-agent) model provider plugin for the Gemini, Claude, and gpt-oss
 models of your Google Antigravity account. No API key, no local proxy, and no `agy` process: the plugin signs in
 with your Google account and calls the models directly from inside Hermes, so Hermes' own system prompt and tools
